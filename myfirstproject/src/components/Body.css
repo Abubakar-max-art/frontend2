@@ -1,0 +1,80 @@
+.main-body{
+ height: 2480px;
+    background-color: rgb(241, 241, 241);
+}
+.main-bag img{
+width: 1560px;
+height: 810px;
+box-shadow: 0 5px 8px rgba(206, 194, 184, 0.562);
+justify-content: center;
+
+
+}
+.main-box5{
+    background-color: aqua;
+    height: 50px;
+}
+.box-card{
+    background-color: rgb(252, 246, 246);
+    width: 290px;
+    height: 383px;
+    box-shadow: 0 5px 8px rgba(26, 23, 23, 0.185);
+   cursor: pointer;
+}
+.box-cont{
+    display: flex;
+    gap: 50px;
+   flex-direction: row;
+   justify-content: center;
+   padding-top: 60px;
+
+
+}
+.cardss{
+    height:270px;
+    padding-left:10px;
+    padding-top: 5px;
+}
+.card
+{ font-weight:lighter;
+    font-size: 7px;
+    padding-left: 9px;
+    text-align: left;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.text{
+    color: rgb(124, 122, 122);
+    font-size:15px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.main-bag {
+  position: relative; 
+  display: inline-block;
+}
+
+.bag-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.bag-text {
+  position: absolute;
+  top: 50%;      
+  left: 50%;      
+  transform: translate(-50%, -50%);
+  color: white;   
+  text-align: center;
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+.bag-text h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.bag-text p {
+  font-size: 1.5rem;
+  margin-top: 0.5rem;
+}
+

@@ -1,0 +1,18 @@
+.main-navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: #0d0d0d;
+    height: 120px;
+  
+    color: aliceblue;
+    font-family:monospace;
+    padding-left: 80px;
+    font-size: 24px;
+}
+.nav{
+display: flex;
+align-items: center;
+gap: 20px;
+font-size: 18px;
+padding-right: 25px;
+}

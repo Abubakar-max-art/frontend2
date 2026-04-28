@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+.img{
+    height:500px
+    
+}
+  </style>
+</head>
+<body>
+    <img src="https://images-cdn.ubuy.co.in/6533e6def47cdc6cd54deb17-small-table-lamp-for-bedroom-bedside.jpg" alt="lamp" class="img" id="1"><br>
+    <button onclick="lighton()">light on</button>
+    <button onclick="lightoff()">light off</button>
+    <script>
+        let a=document.getElementById("1");
+        function lighton(){
+           a.src="https://images-cdn.ubuy.co.in/6533e6def47cdc6cd54deb17-small-table-lamp-for-bedroom-bedside.jpg"
+        }
+        function lightoff(){
+          a.src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQNynOmT8HIAg0b6T3bZiIONH0d5ZtoQwSzQ&s"
+        }
+   
+    </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+.footer-main{
+    background-color: rgb(214, 219, 218);
+    height: 270px;
+    width: 1560px;
+    margin-top: 2150px;
+    display: flex;
+    justify-content: space-around;
+    font-size: 10px;
+
+}

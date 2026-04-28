@@ -1,0 +1,21 @@
+.nav-parent{
+    background-color: #5fe8ec86;
+
+color: aliceblue;
+display: flex;
+justify-content: space-between;
+}
+.nav-option{
+    display: flex;
+    gap: 20px;
+    
+}
+.onclick{
+    border-radius: 10px;
+     background-color: rgba(54, 77, 153, 0.699);
+     margin-right: 8px;
+}
+.click{
+ background-color: aquamarine;
+    border-radius: 10px;
+}

@@ -1,0 +1,28 @@
+.main-body{
+    height: 330px;
+    width: 320px;
+    background-color: rgb(40, 123, 161);
+    border-radius: 10%;
+    margin-left: 40vh;
+
+  
+}
+    
+.body-cards{
+    display: flex;
+
+
+}
+.body2{
+   margin: 10px;
+}
+.img{
+    height: 250px;
+    width: 280px;
+margin-top: 15px;
+}
+.box2{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 70px;
+}

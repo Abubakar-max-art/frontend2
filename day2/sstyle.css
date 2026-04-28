@@ -1,0 +1,63 @@
+.header{
+    background-color: rgb(106, 209, 161);
+    text-align: center;
+    padding: 15px;
+    font-family: fantasy;
+    font-size: 25px;
+    color: rgba(104, 58, 32, 0.877);
+}
+.tag-line{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.navigation{
+    text-align: center;
+}
+.menu{
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+}
+.menu-item img{
+    height: 120px;
+    width: 160px;
+    margin-left: 1px;
+    margin-top:12px;
+    margin-bottom: 2px;
+    border-radius:5px ;
+}
+.menu-t{
+    background: rgb(211, 202, 202);
+    width: 200px;
+    margin: 5px;
+    height: 226px;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    
+}
+.menu-item2
+{
+background: rgb(211, 202, 202);
+    width: 200px;
+    margin: 5px;
+    height: 226px;
+    border-radius: 10px;
+    text-align: center;
+
+}
+.menu-item2 img{
+ height: 120px;
+    width: 160px;
+    margin-left: 1px;
+    margin-top:12px;
+    margin-bottom: 2px;
+    border-radius:5px ;
+}
+
+
+
+
+
+
